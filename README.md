@@ -72,7 +72,7 @@ Novu is the open-source notification infrastructure for developers. A single RES
 
 Everything profiled for Novu is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/novu/](https://apis.io/providers/novu/)** — or go straight to one of the APIs or properties below.
 
-### APIs (20)
+### APIs (21)
 
 - [Novu Inbox / In-App API](https://apis.io/apis/novu/inbox-api/) — Client-side API and React Inbox component for rendering an embedded in-app notification center, marking notifications as read / archived / snoozed, and…
 - [Novu Framework (Code-First Workflows)](https://apis.io/apis/novu/framework/) — Code-first workflow framework that lets developers define notification workflows in TypeScript / JavaScript using `@novu/framework`, then sync them to Novu…
@@ -94,6 +94,7 @@ Everything profiled for Novu is published on APIs.io rather than in this reposit
 - [Novu Translations API](https://apis.io/apis/novu/novu-translations-api/) — Used to localize your notifications to different languages.
 - [Novu Workflows API](https://apis.io/apis/novu/novu-workflows-api/) — All notifications are sent via a workflow. Each workflow acts as a container for the logic and blueprint that are associated with a type of notification in…
 - [Novu Webhooks API](https://apis.io/apis/novu/novu-webhooks-api/) — The Webhooks API from Novu — 0 operation(s) for webhooks.
+- [Novu Agents API](https://apis.io/apis/novu/novu-agents-api/) — Agents are conversational assistants that receive inbound messages from connected channels and respond through a custom code bridge or a managed runtime…
 
 ### Published properties
 
@@ -140,7 +141,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Novu Agentic Access](https://apis.io/agentic-access/novu/novu-agentic-access/)
 
-#### JSON Schema (20)
+#### JSON Schema (27)
 
 The data models the API reads and writes.
 
@@ -149,21 +150,27 @@ The data models the API reads and writes.
 - [CreateEnvironmentRequestDto](https://apis.io/schemas/novu/novu-create-environment-request-dto/)
 - [CreateIntegrationRequestDto](https://apis.io/schemas/novu/novu-create-integration-request-dto/)
 - [CreateSubscriberRequestDto](https://apis.io/schemas/novu/novu-create-subscriber-request-dto/)
+- [CreateTranslationRequestDto](https://apis.io/schemas/novu/novu-create-translation-request-dto/)
 - [CreateWorkflowDto](https://apis.io/schemas/novu/novu-create-workflow-dto/)
 - [EnvironmentResponseDto](https://apis.io/schemas/novu/novu-environment-response-dto/)
 - [ErrorDto](https://apis.io/schemas/novu/novu-error-dto/)
+- [GetMasterJsonResponseDto](https://apis.io/schemas/novu/novu-get-master-json-response-dto/)
+- [ImportMasterJsonResponseDto](https://apis.io/schemas/novu/novu-import-master-json-response-dto/)
 - [IntegrationResponseDto](https://apis.io/schemas/novu/novu-integration-response-dto/)
 - [LayoutResponseDto](https://apis.io/schemas/novu/novu-layout-response-dto/)
 - [MessageResponseDto](https://apis.io/schemas/novu/novu-message-response-dto/)
 - [SubscriberPayloadDto](https://apis.io/schemas/novu/novu-subscriber-payload-dto/)
 - [SubscriberResponseDto](https://apis.io/schemas/novu/novu-subscriber-response-dto/)
 - [TopicResponseDto](https://apis.io/schemas/novu/novu-topic-response-dto/)
+- [TranslationGroupDto](https://apis.io/schemas/novu/novu-translation-group-dto/)
+- [TranslationResponseDto](https://apis.io/schemas/novu/novu-translation-response-dto/)
 - [TriggerEventRequestDto](https://apis.io/schemas/novu/novu-trigger-event-request-dto/)
 - [TriggerEventResponseDto](https://apis.io/schemas/novu/novu-trigger-event-response-dto/)
 - [UpdateEnvironmentRequestDto](https://apis.io/schemas/novu/novu-update-environment-request-dto/)
 - [UpdateIntegrationRequestDto](https://apis.io/schemas/novu/novu-update-integration-request-dto/)
 - [UpdateWorkflowDto](https://apis.io/schemas/novu/novu-update-workflow-dto/)
-- [WorkflowResponseDto](https://apis.io/schemas/novu/novu-workflow-response-dto/)
+- [UploadTranslationsResponseDto](https://apis.io/schemas/novu/novu-upload-translations-response-dto/)
+- …and 2 more published on APIs.io
 
 #### JSON Structure (20)
 
@@ -263,26 +270,29 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Novu Translations Api Phrasing Overlay](https://apis.io/overlays/novu/novu-translations-api-phrasing-overlay/)
 - [Novu Workflows Api Phrasing Overlay](https://apis.io/overlays/novu/novu-workflows-api-phrasing-overlay/)
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Novu — asyncapi rules](https://apis.io/rules/novu/novu-asyncapi-spectral-rules/)
 - [Novu — jsonschema rules](https://apis.io/rules/novu/novu-jsonschema-spectral-rules/)
+- [Novu API Rules](https://apis.io/rules/novu/novu-rules/)
 - [Novu API Rules](https://apis.io/rules/novu/novu-spectral-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Novu Authentication](https://apis.io/security/novu/novu-authentication/)
 - [Novu Domain Security](https://apis.io/security/novu/novu-domain-security/)
+- [Novu Trust Center](https://apis.io/security/novu/novu-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Novu Plans Pricing](https://apis.io/plans/novu/novu-plans-pricing/)
+- [Novu Price Estimates](https://apis.io/plans/novu/novu-price-estimates/)
 
 #### Rate limits (1)
 
@@ -302,9 +312,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://novu.co)
 - [Documentation](https://docs.novu.co)
+- [API reference](https://docs.novu.co/llms-full.txt)
 - [Pricing](https://novu.co/pricing)
 - [Changelog](https://novu.co/changelog)
 - [Blog](https://www.novu.co/blog/)
+- [Security](https://www.novu.co/security/)
+- [Compliance](https://www.novu.co/security/)
 - [Terms of service](https://novu.co/terms)
 - [Privacy policy](https://novu.co/privacy)
 - [GitHub](https://github.com/novuhq)
@@ -312,18 +325,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 63.4** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 72.1** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 78.5 |
+| Contract quality | 85.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 34.2 |
-| Developer ergonomics | 83.3 |
-| Access clarity | 46.1 |
+| Operational transparency | 33.3 |
+| Developer ergonomics | 85.7 |
+| Access clarity | 83.0 |
 
-**Agent readiness 58.4** — agent-ready (gated down from agent-native)
+**Agent readiness 61.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -336,20 +349,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | yes |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.8** — Telecommunications
+**Regulatory alignment 15.8** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/novu/](https://apis.io/providers/novu/).
 
