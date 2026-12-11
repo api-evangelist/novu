@@ -141,10 +141,13 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Novu Agentic Access](https://apis.io/agentic-access/novu/novu-agentic-access/)
 
-#### JSON Schema (27)
+#### JSON Schema (33)
 
 The data models the API reads and writes.
 
+- [AgentIntegrationResponseDto](https://apis.io/schemas/novu/novu-agent-integration-response-dto/)
+- [AgentReplyPayloadDto](https://apis.io/schemas/novu/novu-agent-reply-payload-dto/)
+- [AgentResponseDto](https://apis.io/schemas/novu/novu-agent-response-dto/)
 - [BulkSubscriberCreateDto](https://apis.io/schemas/novu/novu-bulk-subscriber-create-dto/)
 - [BulkTriggerEventDto](https://apis.io/schemas/novu/novu-bulk-trigger-event-dto/)
 - [CreateEnvironmentRequestDto](https://apis.io/schemas/novu/novu-create-environment-request-dto/)
@@ -158,19 +161,16 @@ The data models the API reads and writes.
 - [ImportMasterJsonResponseDto](https://apis.io/schemas/novu/novu-import-master-json-response-dto/)
 - [IntegrationResponseDto](https://apis.io/schemas/novu/novu-integration-response-dto/)
 - [LayoutResponseDto](https://apis.io/schemas/novu/novu-layout-response-dto/)
+- [ListAgentIntegrationsResponseDto](https://apis.io/schemas/novu/novu-list-agent-integrations-response-dto/)
+- [ListAgentsResponseDto](https://apis.io/schemas/novu/novu-list-agents-response-dto/)
 - [MessageResponseDto](https://apis.io/schemas/novu/novu-message-response-dto/)
+- [PlatformApiProxyRequestDto](https://apis.io/schemas/novu/novu-platform-api-proxy-request-dto/)
 - [SubscriberPayloadDto](https://apis.io/schemas/novu/novu-subscriber-payload-dto/)
 - [SubscriberResponseDto](https://apis.io/schemas/novu/novu-subscriber-response-dto/)
 - [TopicResponseDto](https://apis.io/schemas/novu/novu-topic-response-dto/)
 - [TranslationGroupDto](https://apis.io/schemas/novu/novu-translation-group-dto/)
 - [TranslationResponseDto](https://apis.io/schemas/novu/novu-translation-response-dto/)
-- [TriggerEventRequestDto](https://apis.io/schemas/novu/novu-trigger-event-request-dto/)
-- [TriggerEventResponseDto](https://apis.io/schemas/novu/novu-trigger-event-response-dto/)
-- [UpdateEnvironmentRequestDto](https://apis.io/schemas/novu/novu-update-environment-request-dto/)
-- [UpdateIntegrationRequestDto](https://apis.io/schemas/novu/novu-update-integration-request-dto/)
-- [UpdateWorkflowDto](https://apis.io/schemas/novu/novu-update-workflow-dto/)
-- [UploadTranslationsResponseDto](https://apis.io/schemas/novu/novu-upload-translations-response-dto/)
-- …and 2 more published on APIs.io
+- …and 8 more published on APIs.io
 
 #### JSON Structure (20)
 
